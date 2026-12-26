@@ -1,0 +1,26 @@
+{
+  "name": "RexSellwands",
+  "repo": "rexsystems/RexSellwands",
+  "description": "Sell the contents of a chest, barrel, trapped chest, ender chest, or shulker box with a wand",
+  "category": "economy",
+  "keywords": [
+    "sellwand",
+    "sell",
+    "economy",
+    "wand"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
